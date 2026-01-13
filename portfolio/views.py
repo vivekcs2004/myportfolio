@@ -75,4 +75,15 @@ class HobbiesView(View):
                 }
         
         return JsonResponse(data)
-    
+
+class ProjectsView(View):
+
+    def get(self,request,*args,**kwargs):
+
+        data={
+            "project name" : "Snapnotify"
+            ,"description":" face detection surveillance"
+            ,"tech stack":"Python Flask Html"
+        }
+
+        return JsonResponse(data)

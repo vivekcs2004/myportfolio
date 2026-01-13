@@ -22,6 +22,7 @@ from portfolio.views import SkillsView
 from portfolio.views import ContactView
 from portfolio.views import EducationView
 from portfolio.views import HobbiesView
+from portfolio.views import ProjectsView
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -30,5 +31,7 @@ urlpatterns = [
     path('contact/',ContactView.as_view()),
     path('education/',EducationView.as_view()),
     path('hobbies/',HobbiesView.as_view()),
+    path('project/',ProjectsView.as_view()),
+
 
 ]
